@@ -29,10 +29,19 @@ class Command(BaseCommand):
                 "last_name": "User",
                 "role": "admin",
                 "is_staff": True,
+                "is_superuser": True,
             },
         )
         demo.set_password(demo_password)
         demo.email_verified_at = timezone.now()
+        # Superuser so the public demo can fully explore the themed Django
+        # admin — every model, change form, inline, autocomplete, etc. Safe
+        # because the hourly `reset_demo` cron flushes + reseeds, reverting
+        # any visitor changes (including password/permission edits) on a
+        # fixed schedule. Set explicitly (not just via defaults) so an
+        # existing demo user gets upgraded on reseed.
+        demo.is_staff = True
+        demo.is_superuser = True
         demo.save()
 
         # 2. Batch users via factory (randomized, password="password").

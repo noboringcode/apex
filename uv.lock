@@ -17,7 +17,7 @@ wheels = [
 
 [[package]]
 name = "apex-dashboard-django"
-version = "0.18.0"
+version = "0.18.2"
 source = { virtual = "." }
 dependencies = [
     { name = "channels" },

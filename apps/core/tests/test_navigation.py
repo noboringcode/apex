@@ -21,7 +21,7 @@ def test_nav_items_expose_expected_labels():
     from django.utils.translation import override
     with override("en"):
         labels = {str(i.label) for i in NAV_ITEMS}
-    assert labels == {"Overview", "Analytics", "CRM", "eCommerce", "SaaS", "Orders", "Customers", "Invoices", "Mail", "Chat", "Calendar", "Kanban", "Projects", "Team", "Activity", "Files", "Realtime", "Landings", "Pricing", "Support", "Help center", "Blog", "Onboarding", "Components", "Charts", "Coming Soon", "Maintenance", "503 Page", "Forms", "Widgets", "Datatable", "API docs", "Maps", "Products", "Users", "Settings", "Billing", "Organizations"}
+    assert labels == {"Overview", "Analytics", "CRM", "eCommerce", "SaaS", "Orders", "Customers", "Invoices", "Mail", "Chat", "Calendar", "Kanban", "Projects", "Team", "Activity", "Files", "Realtime", "Landings", "Pricing", "Support", "Help center", "Blog", "Onboarding", "Components", "Charts", "Coming Soon", "Maintenance", "503 Page", "Forms", "Widgets", "Datatable", "API docs", "Maps", "Products", "Administration", "Users", "Settings", "Billing", "Organizations"}
 
 
 def test_get_visible_items_filters_staff_only_for_non_staff():

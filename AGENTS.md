@@ -4,7 +4,7 @@ Cross-tool agent instructions for Apex Dashboard (Django edition). Read by Aider
 
 ## What this is
 
-Django 6.0 admin dashboard, v0.18.0. Server-rendered HTML, no SPA. Tailwind v4 + Alpine.js + HTMX + Channels (ASGI/Daphne). 27 Django apps + Apex-themed Django Admin, 1034+ unit tests, multi-tenant orgs, REST API (Django Ninja), realtime via WebSockets, multi-language (en + es). Python 3.12–3.14, deps via `uv`.
+Django 6.0 admin dashboard, v0.18.2. Server-rendered HTML, no SPA. Tailwind v4 + Alpine.js + HTMX + Channels (ASGI/Daphne). 27 Django apps + Apex-themed Django Admin, 1034+ unit tests, multi-tenant orgs, REST API (Django Ninja), realtime via WebSockets, multi-language (en + es). Python 3.12–3.14, deps via `uv`.
 
 Live demo: `https://apex-django.dashboardpack.com/` — `demo` / `ApexShowcase!2026`.
 

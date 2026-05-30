@@ -1,6 +1,6 @@
 # GitHub Copilot Instructions — Apex Dashboard (Django)
 
-Django 6.0 + Tailwind v4 + Alpine.js + HTMX + Channels (ASGI/Daphne). v0.18.0, 27 apps + Apex-themed Django Admin, 1034+ tests, multi-tenant, REST API via Django Ninja, realtime via WebSockets. Python 3.12–3.14, `uv` for deps. Server-rendered, no SPA. Full reference: `CLAUDE.md`.
+Django 6.0 + Tailwind v4 + Alpine.js + HTMX + Channels (ASGI/Daphne). v0.18.2, 27 apps + Apex-themed Django Admin, 1034+ tests, multi-tenant, REST API via Django Ninja, realtime via WebSockets. Python 3.12–3.14, `uv` for deps. Server-rendered, no SPA. Full reference: `CLAUDE.md`.
 
 ## Hard rules
 

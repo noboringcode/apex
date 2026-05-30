@@ -7,6 +7,42 @@
 {% block doc_body %}
 
 <section class="space-y-3">
+  <h2 class="text-lg font-semibold">0.18.2 — Admin prominence + slimmer distribution</h2>
+  <p class="text-sm text-muted-foreground">
+    Header chip linking to <code class="rounded bg-muted px-1 text-xs">/admin/</code>
+    for staff users — a shield-icon button next to the theme toggle,
+    visible on every page. Sidebar "Administration" entry kept for the
+    command palette. Pruned 42 unused screenshots
+    (<code class="rounded bg-muted px-1 text-xs">screenshots/responsive/</code>
+    spot-check artifacts + 19 stale root PNGs superseded by other
+    variants), trimming the distribution zip from ~9.6 MB to ~6 MB.
+    Every remaining screenshot is referenced by README, CHANGELOG, or a
+    template; the capture script stays so anyone can regenerate.
+  </p>
+</section>
+
+<section class="space-y-3">
+  <h2 class="text-lg font-semibold">0.18.1 — First-customer polish</h2>
+  <p class="text-sm text-muted-foreground">
+    Same-day patch addressing three small reports from the first
+    customer on 0.18.0. Added a dedicated <strong>Administration</strong>
+    sidebar entry under the Account group (shield icon, links to
+    <code class="rounded bg-muted px-1 text-xs">/admin/</code>) so the
+    themed admin is discoverable. Fixed the distribution zip to include
+    <code class="rounded bg-muted px-1 text-xs">screenshots/</code> so
+    the bundled README renders with images. Promoted the demo user to
+    superuser in <code class="rounded bg-muted px-1 text-xs">seed_demo</code>
+    (the hourly <code class="rounded bg-muted px-1 text-xs">reset_demo</code>
+    cron reverts any visitor edits). Plus three changelist tweaks:
+    rendered clock-icon glyph on time pickers, left-aligned the primary
+    column cells (browsers default
+    <code class="rounded bg-muted px-1 text-xs">&lt;th&gt;</code> to
+    center+bold), and themed the multi-column sort header controls
+    (Lucide × / priority badge / direction toggle).
+  </p>
+</section>
+
+<section class="space-y-3">
   <h2 class="text-lg font-semibold">0.18.0 — Apex-themed Django Admin</h2>
   <p class="text-sm text-muted-foreground">
     Django's <code class="rounded bg-muted px-1 text-xs">/admin/</code> is

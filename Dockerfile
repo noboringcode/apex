@@ -58,10 +58,8 @@ COPY --from=css-builder /app/static/css/app.css ./static/css/app.css
 
 # Compile translations + collect static
 RUN uv run python manage.py compilemessages || true
-RUN SECRET_KEY=collectstatic-only ALLOWED_HOSTS=* DATABASE_URL=postgres://x:x@localhost/x \
+RUN SECRET_KEY=collectstatic-only ALLOWED_HOSTS=* \
     uv run python manage.py collectstatic --noinput
-#RUN SECRET_KEY=collectstatic-only ALLOWED_HOSTS=* \
-#    uv run python manage.py collectstatic --noinput
 
 # Non-root user
 RUN useradd --create-home --uid 1000 apex && chown -R apex:apex /app
